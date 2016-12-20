@@ -10,9 +10,9 @@ $ php artisan make:model -m -c -r Category
 
 **Criará os arquivos:**
 
-* app/Category.php
-* app/Http/Controller/CategoryController.php
-* database/migrations/2016_12_20_131440_create_categories_table.php
+* [app/Category.php](../../blob/master/app/Category.php)
+* [app/Http/Controller/CategoryController.php](../../blob/master/app/Http/Controller/CategoryController.php)
+* [database/migrations/2016_12_20_131440_create_categories_table.php](../../blob/master/database/migrations/2016_12_20_131440_create_categories_table.php )
 
 ## Códigos
 
